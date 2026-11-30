@@ -1,6 +1,6 @@
 # template-repo
 
-Starter for my webpack projects: webpack, ESLint and Prettier already set up.
+Starter for my webpack projects: webpack, ESLint, Prettier and Jest (with Babel) already set up.
 
 ## Starting a new project
 
@@ -15,6 +15,7 @@ Starter for my webpack projects: webpack, ESLint and Prettier already set up.
 | ---------------- | ------------------------------- |
 | `npm run dev`    | Dev server with live reload     |
 | `npm run build`  | Build the site into `dist/`     |
+| `npm test`       | Run Jest tests                  |
 | `npm run lint`   | Check code with ESLint          |
 | `npm run format` | Format every file with Prettier |
 
